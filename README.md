@@ -23,10 +23,12 @@ A full-stack Product Management Application built using React, Node.js, Express.
 - Search Products
 - Filter by Subcategory
 - Pagination
+- Responsive Design for Desktop and Mobile Screens
 
 ## Assessment Requirements
 
-
+| Requirement | Status |
+|---|---|
 | User Signup and Login | Completed |
 | Add Category | Completed |
 | Add Subcategory | Completed |
@@ -40,6 +42,7 @@ A full-stack Product Management Application built using React, Node.js, Express.
 | Filter by Subcategory | Completed |
 | Pagination | Implemented |
 | MVC Architecture | Implemented |
+| Responsive Design | Implemented |
 
 ## Project Architecture
 
