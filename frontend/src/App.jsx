@@ -262,6 +262,7 @@ function App() {
         alert("Signup successful! Please login.");
         setIsLogin(true);
         setName("");
+        setEmail("");
         setPassword("");
         setMessage("");
       }
@@ -271,17 +272,17 @@ function App() {
   };
 
   // Logout
-const handleLogout = () => {
-  localStorage.removeItem("token");
+  const handleLogout = () => {
+    localStorage.removeItem("token");
 
-  setToken("");
-  setEmail("");
-  setPassword("");
-  setName("");
-  setMessage("");
-  setIsLogin(true);
-  setActivePage("Dashboard");
-};
+    setToken("");
+    setEmail("");
+    setPassword("");
+    setName("");
+    setMessage("");
+    setIsLogin(true);
+    setActivePage("Dashboard");
+  };
   // Fetch categories list
   const fetchCategoriesList = async () => {
     try {
@@ -597,6 +598,9 @@ const handleLogout = () => {
 
             <span onClick={() => {
               setIsLogin(!isLogin);
+              setName("");
+              setEmail("");
+              setPassword("");
               setMessage("");
             }}>
               {isLogin ? " Signup" : " Login"}
@@ -658,7 +662,7 @@ const handleLogout = () => {
             totalProducts={totalProducts}
             totalCategories={totalCategories}
             totalSubCategories={totalSubCategories}
-             totalWishlist={totalWishlist}
+            totalWishlist={totalWishlist}
           />
         )}
 
