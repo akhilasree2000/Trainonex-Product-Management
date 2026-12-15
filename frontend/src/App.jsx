@@ -271,11 +271,17 @@ function App() {
   };
 
   // Logout
-  const handleLogout = () => {
-    localStorage.removeItem("token");
-    setToken("");
-    setActivePage("Dashboard");
-  };
+const handleLogout = () => {
+  localStorage.removeItem("token");
+
+  setToken("");
+  setEmail("");
+  setPassword("");
+  setName("");
+  setMessage("");
+  setIsLogin(true);
+  setActivePage("Dashboard");
+};
   // Fetch categories list
   const fetchCategoriesList = async () => {
     try {
