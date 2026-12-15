@@ -26,7 +26,6 @@ A full-stack Product Management Application built using React, Node.js, Express.
 
 ## Assessment Requirements
 
- Requirement  Status 
 
 | User Signup and Login | Completed |
 | Add Category | Completed |
@@ -46,11 +45,11 @@ A full-stack Product Management Application built using React, Node.js, Express.
 
 The backend follows MVC architecture with separate folders for:
 
-   Models
-   Controllers
-   Routes
-   Middleware
-   Config
+- Models
+- Controllers
+- Routes
+- Middleware
+- Config
 
 The frontend is organized into reusable components and separate pages.
 
