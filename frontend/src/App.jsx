@@ -61,7 +61,7 @@ function App() {
     const fetchProducts = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/products"
+          "https://trainonex-product-management.onrender.com/api/products"
         );
 
         const data = await response.json();
@@ -76,7 +76,7 @@ function App() {
     const fetchCategories = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/categories"
+          "https://trainonex-product-management.onrender.com/api/categories"
         );
 
         const data = await response.json();
@@ -90,7 +90,7 @@ function App() {
     const fetchSubCategoriesCount = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/subcategories"
+          "https://trainonex-product-management.onrender.com/api/subcategories"
         );
 
         const data = await response.json();
@@ -109,7 +109,7 @@ function App() {
     const fetchWishlist = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/wishlist",
+          "https://trainonex-product-management.onrender.com/api/wishlist",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -142,7 +142,7 @@ function App() {
         setLoading(true);
 
         const response = await fetch(
-          `http://localhost:5000/api/products?search=${search}&subCategory=${selectedFilterSubCategory}&page=${currentPage}&limit=5`
+          `https://trainonex-product-management.onrender.com/api/products?search=${search}&subCategory=${selectedFilterSubCategory}&page=${currentPage}&limit=5`
         );
 
         const data = await response.json();
@@ -167,7 +167,7 @@ function App() {
       const fetchSubCategories = async () => {
         try {
           const response = await fetch(
-            "http://localhost:5000/api/subcategories"
+            "https://trainonex-product-management.onrender.com/api/subcategories"
           );
 
           const data = await response.json();
@@ -189,13 +189,13 @@ function App() {
       const fetchFormData = async () => {
         try {
           const categoryRes = await fetch(
-            "http://localhost:5000/api/categories"
+            "https://trainonex-product-management.onrender.com/api/categories"
           );
           const categoryData = await categoryRes.json();
           setCategories(categoryData);
 
           const subCategoryRes = await fetch(
-            "http://localhost:5000/api/subcategories"
+            "https://trainonex-product-management.onrender.com/api/subcategories"
           );
           const subCategoryData = await subCategoryRes.json();
 
@@ -232,7 +232,7 @@ function App() {
       const endpoint = isLogin ? "login" : "signup";
 
       const response = await fetch(
-        `http://localhost:5000/api/users/${endpoint}`,
+        `https://trainonex-product-management.onrender.com/api/users/${endpoint}`,
         {
           method: "POST",
           headers: {
@@ -279,7 +279,7 @@ function App() {
   // Fetch categories list
   const fetchCategoriesList = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/categories");
+      const response = await fetch("https://trainonex-product-management.onrender.com/api/categories");
       const data = await response.json();
       setCategoryList(data);
       setCategories(data);
@@ -292,7 +292,7 @@ function App() {
   const fetchSubCategoriesList = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/subcategories"
+        "https://trainonex-product-management.onrender.com/api/subcategories"
       );
 
       const data = await response.json();
@@ -314,7 +314,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/subcategories",
+        "https://trainonex-product-management.onrender.com/api/subcategories",
         {
           method: "POST",
           headers: {
@@ -352,7 +352,7 @@ function App() {
       return;
     }
     try {
-      const response = await fetch("http://localhost:5000/api/categories", {
+      const response = await fetch("https://trainonex-product-management.onrender.com/api/categories", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -417,7 +417,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/products/${productId}`,
+        `https://trainonex-product-management.onrender.com/api/products/${productId}`,
         {
           method: "DELETE",
         }
@@ -433,7 +433,7 @@ function App() {
       alert("Product deleted successfully!");
 
       const productRes = await fetch(
-        `http://localhost:5000/api/products?search=${search}`
+        `https://trainonex-product-management.onrender.com/api/products?search=${search}`
       );
 
       const productData = await productRes.json();
@@ -451,8 +451,8 @@ function App() {
     try {
       const response = await fetch(
         isEditing
-          ? `http://localhost:5000/api/products/${editProductId}`
-          : "http://localhost:5000/api/products",
+          ? `https://trainonex-product-management.onrender.com/api/products/${editProductId}`
+          : "https://trainonex-product-management.onrender.com/api/products",
         {
           method: isEditing ? "PUT" : "POST",
           headers: {
@@ -493,7 +493,7 @@ function App() {
       setVariants([{ ram: "", price: "", quantity: "" }]);
 
       const productRes = await fetch(
-        `http://localhost:5000/api/products?search=${search}`
+        `https://trainonex-product-management.onrender.com/api/products?search=${search}`
       );
 
       const productData = await productRes.json();
@@ -517,7 +517,7 @@ function App() {
     }
     try {
       const response = await fetch(
-        "http://localhost:5000/api/wishlist",
+        "https://trainonex-product-management.onrender.com/api/wishlist",
         {
           method: "POST",
           headers: {

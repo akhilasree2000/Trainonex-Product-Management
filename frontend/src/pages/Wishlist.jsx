@@ -11,7 +11,7 @@ function Wishlist({ token, onWishlistRemove }) {
                 setLoading(true);
 
                 const response = await fetch(
-                    "http://localhost:5000/api/wishlist",
+                    "https://trainonex-product-management.onrender.com/api/wishlist",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`,
@@ -41,7 +41,7 @@ function Wishlist({ token, onWishlistRemove }) {
         }
         try {
             const response = await fetch(
-                `http://localhost:5000/api/wishlist/${productId}`,
+                `https://trainonex-product-management.onrender.com/api/wishlist/${productId}`,
                 {
                     method: "DELETE",
                     headers: {
